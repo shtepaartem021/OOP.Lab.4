@@ -1,0 +1,14 @@
+C:\Users\ashte\OneDrive\Рабочий стол\Work\Об’єктно-орієнтоване програмування\Лабораторні\Лабораторна робота №4\StarWarsSimulation\bin\Debug\net10.0\StarWarsSimulation.exe
+C:\Users\ashte\OneDrive\Рабочий стол\Work\Об’єктно-орієнтоване програмування\Лабораторні\Лабораторна робота №4\StarWarsSimulation\bin\Debug\net10.0\StarWarsSimulation.deps.json
+C:\Users\ashte\OneDrive\Рабочий стол\Work\Об’єктно-орієнтоване програмування\Лабораторні\Лабораторна робота №4\StarWarsSimulation\bin\Debug\net10.0\StarWarsSimulation.runtimeconfig.json
+C:\Users\ashte\OneDrive\Рабочий стол\Work\Об’єктно-орієнтоване програмування\Лабораторні\Лабораторна робота №4\StarWarsSimulation\bin\Debug\net10.0\StarWarsSimulation.dll
+C:\Users\ashte\OneDrive\Рабочий стол\Work\Об’єктно-орієнтоване програмування\Лабораторні\Лабораторна робота №4\StarWarsSimulation\bin\Debug\net10.0\StarWarsSimulation.pdb
+C:\Users\ashte\OneDrive\Рабочий стол\Work\Об’єктно-орієнтоване програмування\Лабораторні\Лабораторна робота №4\StarWarsSimulation\obj\Debug\net10.0\StarWarsSimulation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ashte\OneDrive\Рабочий стол\Work\Об’єктно-орієнтоване програмування\Лабораторні\Лабораторна робота №4\StarWarsSimulation\obj\Debug\net10.0\StarWarsSimulation.AssemblyInfoInputs.cache
+C:\Users\ashte\OneDrive\Рабочий стол\Work\Об’єктно-орієнтоване програмування\Лабораторні\Лабораторна робота №4\StarWarsSimulation\obj\Debug\net10.0\StarWarsSimulation.AssemblyInfo.cs
+C:\Users\ashte\OneDrive\Рабочий стол\Work\Об’єктно-орієнтоване програмування\Лабораторні\Лабораторна робота №4\StarWarsSimulation\obj\Debug\net10.0\StarWarsSimulation.csproj.CoreCompileInputs.cache
+C:\Users\ashte\OneDrive\Рабочий стол\Work\Об’єктно-орієнтоване програмування\Лабораторні\Лабораторна робота №4\StarWarsSimulation\obj\Debug\net10.0\StarWarsSimulation.dll
+C:\Users\ashte\OneDrive\Рабочий стол\Work\Об’єктно-орієнтоване програмування\Лабораторні\Лабораторна робота №4\StarWarsSimulation\obj\Debug\net10.0\refint\StarWarsSimulation.dll
+C:\Users\ashte\OneDrive\Рабочий стол\Work\Об’єктно-орієнтоване програмування\Лабораторні\Лабораторна робота №4\StarWarsSimulation\obj\Debug\net10.0\StarWarsSimulation.pdb
+C:\Users\ashte\OneDrive\Рабочий стол\Work\Об’єктно-орієнтоване програмування\Лабораторні\Лабораторна робота №4\StarWarsSimulation\obj\Debug\net10.0\StarWarsSimulation.genruntimeconfig.cache
+C:\Users\ashte\OneDrive\Рабочий стол\Work\Об’єктно-орієнтоване програмування\Лабораторні\Лабораторна робота №4\StarWarsSimulation\obj\Debug\net10.0\ref\StarWarsSimulation.dll
